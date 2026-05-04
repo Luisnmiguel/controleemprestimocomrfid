@@ -1,0 +1,106 @@
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid (main) $ pwd
+/workspaces/controleemprestimocomrfid
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid (main) $ mkdir app
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid (main) $ cd app
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app (main) $ pwd
+/workspaces/controleemprestimocomrfid/app
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app (main) $ touch app.py
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app (main) $ mkdir templates
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app (main) $ cd templates
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ touch index.html
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ pip install flask flask_sqlalchemy
+Collecting flask
+  Downloading flask-3.1.3-py3-none-any.whl.metadata (3.2 kB)
+Collecting flask_sqlalchemy
+  Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl.metadata (3.4 kB)
+Collecting blinker>=1.9.0 (from flask)
+  Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+Collecting click>=8.1.3 (from flask)
+  Downloading click-8.3.3-py3-none-any.whl.metadata (2.6 kB)
+Collecting itsdangerous>=2.2.0 (from flask)
+  Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+Requirement already satisfied: jinja2>=3.1.2 in /home/codespace/.local/lib/python3.12/site-packages (from flask) (3.1.6)
+Requirement already satisfied: markupsafe>=2.1.1 in /home/codespace/.local/lib/python3.12/site-packages (from flask) (3.0.3)
+Collecting werkzeug>=3.1.0 (from flask)
+  Downloading werkzeug-3.1.8-py3-none-any.whl.metadata (4.0 kB)
+Collecting sqlalchemy>=2.0.16 (from flask_sqlalchemy)
+  Downloading sqlalchemy-2.0.49-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (9.5 kB)
+Collecting greenlet>=1 (from sqlalchemy>=2.0.16->flask_sqlalchemy)
+  Downloading greenlet-3.5.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.7 kB)
+Requirement already satisfied: typing-extensions>=4.6.0 in /home/codespace/.local/lib/python3.12/site-packages (from sqlalchemy>=2.0.16->flask_sqlalchemy) (4.15.0)
+Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+Downloading flask_sqlalchemy-3.1.1-py3-none-any.whl (25 kB)
+Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Downloading click-8.3.3-py3-none-any.whl (110 kB)
+Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Downloading sqlalchemy-2.0.49-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.4/3.4 MB 42.6 MB/s  0:00:00
+Downloading greenlet-3.5.0-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (611 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 611.4/611.4 kB 24.0 MB/s  0:00:00
+Downloading werkzeug-3.1.8-py3-none-any.whl (226 kB)
+
+Installing collected packages: werkzeug, itsdangerous, greenlet, click, blinker, sqlalchemy, flask, flask_sqlalchemy
+Successfully installed blinker-1.9.0 click-8.3.3 flask-3.1.3 flask_sqlalchemy-3.1.1 greenlet-3.5.0 itsdangerous-2.2.0 sqlalchemy-2.0.49 werkzeug-3.1.8
+
+[notice] A new release of pip is available: 26.0.1 -> 26.1
+[notice] To update, run: python3 -m pip install --upgrade pip
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ 
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ pip install django
+Collecting django
+  Downloading django-6.0.4-py3-none-any.whl.metadata (3.9 kB)
+Collecting asgiref>=3.9.1 (from django)
+  Downloading asgiref-3.11.1-py3-none-any.whl.metadata (9.3 kB)
+Collecting sqlparse>=0.5.0 (from django)
+  Downloading sqlparse-0.5.5-py3-none-any.whl.metadata (4.7 kB)
+Downloading django-6.0.4-py3-none-any.whl (8.4 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.4/8.4 MB 23.0 MB/s  0:00:00
+Downloading asgiref-3.11.1-py3-none-any.whl (24 kB)
+Downloading sqlparse-0.5.5-py3-none-any.whl (46 kB)
+Installing collected packages: sqlparse, asgiref, django
+Successfully installed asgiref-3.11.1 django-6.0.4 sqlparse-0.5.5
+
+[notice] A new release of pip is available: 26.0.1 -> 26.1
+[notice] To update, run: python3 -m pip install --upgrade pip
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ cd virtual
+bash: cd: virtual: No such file or directory
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ mkdir virtual
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ pwd
+/workspaces/controleemprestimocomrfid/app/templates
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ ls
+index.html  virtual
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ cd ..
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app (main) $ ls
+app.py  templates
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app (main) $ ls - la
+ls: cannot access '-': No such file or directory
+ls: cannot access 'la': No such file or directory
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app (main) $ ls -la
+total 12
+drwxrwxrwx+ 3 codespace codespace 4096 May  4 17:31 .
+drwxrwxrwx+ 4 codespace root      4096 May  4 17:27 ..
+-rw-rw-rw-  1 codespace codespace    0 May  4 17:28 app.py
+drwxrwxrwx+ 3 codespace codespace 4096 May  4 17:42 templates
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app (main) $ cd templates
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ ls
+index.html  virtual
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ git add
+Nothing specified, nothing added.
+hint: Maybe you wanted to say 'git add .'?
+hint: Disable this message with "git config set advice.addEmptyPathspec false"
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ git add .
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ 
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ git add .
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ git commit -m "1 encontro django/flask"
+[main 63c9947] 1 encontro django/flask
+ 1 file changed, 11 insertions(+)
+ create mode 100644 app/templates/index.html
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ git push
+Enumerating objects: 6, done.
+Counting objects: 100% (6/6), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (5/5), 524 bytes | 524.00 KiB/s, done.
+Total 5 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Luisnmiguel/controleemprestimocomrfid
+   6b786dd..63c9947  main -> main
+@Luisnmiguel ➜ /workspaces/controleemprestimocomrfid/app/templates (main) $ git add .
